@@ -1,0 +1,11 @@
+# Videos: quedan solo en disco (ver videos/INDICE-videos.md)
+*.mp4
+*.webm
+*.mkv
+*.part
+*.ytdl
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
